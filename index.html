@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SVF Majestic Flats</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Header -->
+  <section id="header-section">
+    <div id="header-row">
+      <div id="header-col1">
+        <h1>SVF Majestic</h1>
+      </div>
+      <div id="header-col2">
+        <nav>
+
+          <a href="#about" class="header-nav">About</a>
+          <a href="#amenities" class="header-nav">Amenities</a>
+          <a href="#gallery" class="header-nav">Gallery</a>
+          <a href="#location" class="header-nav">Location</a>
+          <a href="#contact" class="header-nav">Contact</a>
+
+        </nav>
+      </div>
+    </div>
+  </section>
+
+  <!-- Banner (h1, p, button remain here) -->
+  <section id="banner-section">
+    <div id="banner-row">
+      <div id="banner-col1">
+        <h1>Luxury 2 & 3 BHK Flats</h1>
+        <p>Modern living in Lenin Nagar, Chennai – starting at just ₹49 Lakhs.</p>
+        <button class="btn">Book a Visit</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARDS: placed OUTSIDE the banner so they start below it -->
+  <section id="cards-section">
+    <div class="cards">
+      <div class="card">
+        <h2>2 BHK</h2>
+        <p>1008 sq.ft <br> ₹49 Lakhs + Reg</p>
+      </div>
+      <div class="card">
+        <h2>3 BHK</h2>
+        <p>1250 sq.ft <br> ₹65 Lakhs + Reg</p>
+      </div>
+      <div class="card">
+        <h2>Highlights</h2>
+        <p>3 Floors, 6 Flats, East Facing</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div id="about-row1">
+      <div id="about-col">
+        <h2>Project Details</h2>
+      </div>
+    </div>
+
+    <div id="about-row2">
+      <div id="about-col1">
+        <ul>
+          <li>Floors: 3</li>
+          <li>Flats per Floor: 2</li>
+          <li>Total Flats: 6</li>
+          <li>Sold: 2</li>
+        </ul>
+      </div>
+
+      <div id="about-col2">
+        <ul>
+          <li>Location: Lenin Nagar, Arthi Street</li>
+          <li>City: Chennai, TN 600053</li>
+          <li>Facing: East</li>
+        </ul>
+
+      </div>
+
+  </section>
+
+  <section id="amenities">
+    <h2>Nearby Amenities</h2>
+    <div class="amenities-cards">
+      <div class="amenities-detail">G K Shetty School – 1 min</div>
+      <div class="amenities-detail">Be Well Hospital – 2 mins</div>
+      <div class="amenities-detail">Singapore Shopping Mall – 3 mins</div>
+      <div class="amenities-detail">Rakki Cinemas – 3 mins</div>
+      <div class="amenities-detail">MSK Diamond Mahal – 1 min</div>
+      <div class="amenities-detail">A2B (Adyar) – 1 min</div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="slider">
+      <div class="slides">
+        <img src="Images/Slide1.jpeg" alt="Flat Interior 1">
+        <img src="Images/Slide2.jpeg" alt="Flat Interior 2">
+        <img src="Images/Slide3.jpg" alt="Flat Interior 3">
+        <img src="Images/Slide4.jpg" alt="Flat Interior 4">
+      </div>
+    </div>
+  </section>
+
+  <section id="location">
+    <h2>Location Map</h2>
+
+    <div style="margin: auto; max-width: 1300px; padding: 0px 40px;">
+      <iframe src="https://maps.google.com/maps?q=Chennai%20Lenin%20Nagar&t=&z=15&ie=UTF8&iwloc=&output=embed"
+        width:100%;height:750px;border:0;border-radius:12px;margin-top:20px;>
+      </iframe>
+    </div>
+  </section>
+
+
+  <section id="contact">
+    <h2>Get in Touch</h2>
+
+    <form action="#" method="POST">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" placeholder="Your Name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Your Email" required>
+
+      <label for="phone">Phone</label>
+      <input type="tel" id="phone" name="phone" placeholder="Your Phone Number">
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" placeholder="Write your message..." rows="5"></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>📞 +91 98765 43210 | ✉️ info@svfhomes.com</p>
+    <p>&copy; 2025 SVF Homes. All Rights Reserved.</p>
+  </footer>
+
+</body>
+
+</html>
